@@ -33,3 +33,7 @@ curl -X POST http://localhost:8000/predict -H "Content-Type: application/json" -
 3. Language: **Docker**; Root Directory: blank (Dockerfile is at root).
 4. Health Check Path: `/health`. Create the service.
 5. Test: `curl https://<your-service>.onrender.com/health`
+
+
+## 4. Live Deploy on Render
+https://heart-disease-prediction-ve18.onrender.com
