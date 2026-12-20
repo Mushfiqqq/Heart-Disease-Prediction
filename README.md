@@ -35,5 +35,5 @@ curl -X POST http://localhost:8000/predict -H "Content-Type: application/json" -
 5. Test: `curl https://<your-service>.onrender.com/health`
 
 
-## 4. Live Deploy on Render
+## 5. Live Deploy on Render
 https://heart-disease-prediction-ve18.onrender.com
